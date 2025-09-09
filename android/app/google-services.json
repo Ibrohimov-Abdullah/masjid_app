@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1077158822866",
+    "project_id": "masjid-01",
+    "storage_bucket": "masjid-01.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1077158822866:android:bef1cc6628bacf99e97e0b",
+        "android_client_info": {
+          "package_name": "com.masjid.masjid_expenses"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB1UD7kAeibsYeFBLlwvqSFSL_J7TQxdnQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
